@@ -1,19 +1,30 @@
 COILBREAKER — Press kit
 
-COILBREAKER is a top-down 3D survivor game. You steer a mechanical snake through the Scrapyard. Weapons fire automatically, and their firing direction depends on where you mount them.
+Drive a mechanical snake through hordes of machines in this action roguelite. Move your weapons to change how they fire. Plot a route through Expedition or see how long you can last in Survival.
 
 Developer and publisher — Rogue Paradigm · Elys · France
 Platform — Windows · Steam
+Demo — Free on Steam
 Early Access — Q1 2027
-Price — To be announced
-Genre — Survivor roguelite · Single-player
-Demo — Coming soon.
-Languages — Interface and subtitles in English, French, German, Spanish, Italian, Brazilian Portuguese, Russian, Japanese, Korean and Simplified Chinese. English and French voice work.
+Full game price — To be announced
+Genre — Action roguelite · Single-player
+Game modes — Expedition · Survival
+Voice acting — English, French and Korean
+Interface and subtitles — English, French, German, Spanish, Italian, Brazilian Portuguese, Russian, Japanese, Korean and Simplified Chinese
 
-The goal for version 1.0 is at least four biomes in total, including the Scrapyard. Elys plans to add weapons, snakes and drivers. Wave-based combat and a mode closer to a roguelike are ideas she wants to try.
+Expedition
+Choose missions in the Scrapyard. After each extraction, stop at the Rotonde to change your loadout. Play all four sectors of Act 1 in the demo. Once you beat the Ram, you can keep your snake and loop through the act again.
 
-You may stream COILBREAKER and publish videos of it, monetized or not.
-Generative AI was used to create and edit visuals and assist with translation. Sentinelle’s French and English lines are prerecorded audio generated with ElevenLabs and, for some lines, local speech synthesis tools. No AI content is generated during gameplay.
+Survival
+Survive 20 minutes of machine attacks on a map that changes every run. Every two minutes, you get a copy of an equipped part and a workshop token. At the 20-minute mark, extract or stay and try to beat your record.
 
-Steam: https://store.steampowered.com/app/5236670/
-Contact: elys@rogueparadigm.com
+Early Access
+Elys plans to add more biomes, bosses, weapons, snakes and pilots during Early Access.
+
+You may stream COILBREAKER and publish gameplay videos, monetized or not.
+
+Generative AI was used to create and edit visuals and assist with translation. The English, French and Korean voices were synthesized before being added to the game. No AI content is generated during gameplay.
+
+Steam — https://store.steampowered.com/app/5236670/COILBREAKER/
+Press kit — https://rogueparadigm.com/coilbreaker/press/
+Contact — elys@rogueparadigm.com
