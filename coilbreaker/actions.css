@@ -1,0 +1,82 @@
+/* Même bouton sur l’accueil du studio, la fiche du jeu et le kit presse. */
+@font-face {
+  font-family: Coil;
+  src: url(assets/BarlowCondensed-BlackItalic.ttf);
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+.cb-action {
+  --face: #fff4df;
+  --edge: #100d18;
+  --shape: polygon(0 0,100% 0,100% calc(100% - 11px),calc(100% - 11px) 100%,0 100%);
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .48em;
+  min-height: 52px;
+  padding: .5em .92em;
+  border: 0;
+  background: none;
+  color: #110e1a;
+  font: italic 900 21px/1.05 Coil, "Arial Narrow", sans-serif;
+  text-transform: uppercase;
+  text-align: center;
+  text-decoration: none;
+  filter: drop-shadow(2px 3px 0 #090810);
+  cursor: pointer;
+}
+.cb-action::before, .cb-action::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background: var(--edge);
+  clip-path: var(--shape);
+}
+.cb-action::after {
+  inset: 2px;
+  z-index: -1;
+  background: radial-gradient(circle,#110e1a19 1.3px,transparent 1.6px) right top/5px 5px,
+              var(--face);
+}
+.cb-action.buy { --face: #74f5cf; }
+.cb-action.buy::after {
+  background: linear-gradient(104deg,var(--face) 52%,transparent 93%),
+              radial-gradient(circle,#110e1a28 1.25px,transparent 1.55px) right top/5px 5px,
+              var(--face);
+}
+.cb-action.buy i, .cb-action.watch i {
+  width: 0;
+  height: 0;
+  border-block: .29em solid transparent;
+  border-left: .48em solid currentColor;
+}
+.cb-action.buy span {
+  width: .26em;
+  height: 1.1em;
+  margin-left: 1.15em;
+  transform: skewX(-23deg);
+  background: #110e1a87;
+  box-shadow: -.42em 0 #110e1a54, -.84em 0 #110e1a26;
+}
+.cb-action:is(:hover,:focus-visible) {
+  --edge: #ff3974;
+  color: #110e1a;
+  text-decoration: none;
+}
+.cb-action:is(:hover,:focus-visible)::before { inset: -2px; }
+.cb-action:focus-visible { outline: 2px solid #fff4df; outline-offset: 3px; }
+.cb-action:active { transform: translate(2px,2px); filter: none; }
+.game-card .cb-action, .hero-actions .cb-action {
+  min-height: 44px;
+  font-size: 18px;
+}
+@media (max-width: 470px) {
+  .cb-action { font-size: 18px; padding-inline: .7em; min-height: 48px; }
+}
+@media (forced-colors: active) {
+  .cb-action { border: 2px solid ButtonText; }
+}
