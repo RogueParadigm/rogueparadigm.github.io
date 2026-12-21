@@ -1,19 +1,30 @@
 COILBREAKER — Kit presse
 
-COILBREAKER est un survivor en 3D vu de dessus. Tu pilotes un serpent mécanique dans La Casse. Ses armes tirent automatiquement et la direction du tir dépend de leur place sur le serpent.
+Pilote un serpent mécanique contre des hordes de machines dans ce roguelite d’action. Déplace tes armes pour changer leur façon de tirer. Choisis ta route en Expédition ou tiens le plus longtemps possible en Survie.
 
 Développement et édition — Rogue Paradigm · Elys · France
 Plateforme — Windows · Steam
+Démo — Disponible gratuitement sur Steam
 Accès anticipé — 1ᵉʳ trimestre 2027
-Prix — À annoncer
-Genre — Survivor roguelite · Solo
-Démo — À venir.
-Langues — Interface et sous-titres en français, anglais, allemand, espagnol, italien, portugais du Brésil, russe, japonais, coréen et chinois simplifié. Voix en français et en anglais.
+Prix du jeu — À annoncer
+Genre — Roguelite d’action · Solo
+Modes de jeu — Expédition · Survie
+Voix — Français, anglais et coréen
+Interface et sous-titres — Français, anglais, allemand, espagnol, italien, portugais du Brésil, russe, japonais, coréen et chinois simplifié
 
-L’objectif pour la version 1.0 est d’atteindre au moins quatre biomes au total, La Casse comprise. Elys prévoit d’ajouter des armes, des serpents et des pilotes. Les combats par vagues et un mode plus proche du roguelike font partie des pistes à tester.
+Expédition
+Choisis tes missions dans La Casse. Après chaque extraction, passe à la Rotonde pour réorganiser ton équipement. La démo comprend les quatre secteurs du premier acte. Une fois le Bélier vaincu, tu peux continuer en boucle avec ton serpent.
+
+Survie
+Résiste aux vagues de machines pendant 20 minutes sur une carte qui change à chaque partie. Toutes les deux minutes, tu gagnes une copie d’une pièce équipée et un jeton d’atelier. Au bout des 20 minutes, tu peux partir ou rester pour battre ton record.
+
+Accès anticipé
+Elys prévoit d’ajouter des biomes, des boss, des armes, des serpents et des pilotes au fil de l’accès anticipé.
 
 Tu peux diffuser COILBREAKER en direct et publier des vidéos du jeu, monétisées ou non.
-L’IA générative a servi à créer et retoucher des visuels et à aider à la traduction. Les répliques de Sentinelle en français et en anglais sont des fichiers audio préparés avec ElevenLabs et, pour certaines répliques, des outils locaux de synthèse vocale. Aucun contenu n’est généré par IA pendant la partie.
 
-Steam: https://store.steampowered.com/app/5236670/
-Contact: elys@rogueparadigm.com
+L’IA générative a servi à créer et retoucher des visuels et à aider à la traduction. Les voix françaises, anglaises et coréennes ont été produites par synthèse vocale avant leur intégration au jeu. Aucun contenu n’est généré par IA pendant la partie.
+
+Steam — https://store.steampowered.com/app/5236670/COILBREAKER/
+Kit presse — https://rogueparadigm.com/coilbreaker/press/fr.html
+Contact — elys@rogueparadigm.com
